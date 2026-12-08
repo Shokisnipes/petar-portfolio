@@ -1,13 +1,83 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>petar-portfolio</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JROQS BBQ</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="ad-container story">
+
+    <!-- Hero -->
+    <section class="hero">
+      <h1 class="brand-name">JROQS BBQ</h1>
+      <p class="tagline highlight">
+        Brisket and pulled pork can be added to all orders
+      </p>
+    </section>
+
+    <!-- Super Bowl Platter -->
+    <section class="feature">
+      <h2>Super Bowl Platter</h2>
+      <div class="divider"></div>
+
+      <ul class="feature-list">
+        <li>1 Whole Tri Tip</li>
+        <li>1 Full Rack of Ribs</li>
+        <li>2 lbs. Brisket</li>
+        <li>2 lbs. Pulled Pork</li>
+        <li>5 Chicken Quarters</li>
+        <li>10 Hot Links or Chicken Apple Sausage</li>
+        <li>12 Rolls</li>
+        <li>3 Pints of Chili Beans</li>
+        <li>3 Pints of Mac & Cheese</li>
+        <li>2 Banana Pudding</li>
+      </ul>
+
+      <div class="price">$325</div>
+    </section>
+
+    <!-- Platters -->
+    <section class="platters">
+      <h2>Platters</h2>
+
+      <p class="description">
+        Each platter comes with a choice of meat, 1 pint of beans,
+        1 pint of mac & cheese, 4 chicken apple sausages or
+        4 hot links, 6 rolls, and banana pudding
+      </p>
+
+      <div class="platter-grid">
+        <div>Tri-Tip <span>$90</span></div>
+        <div>Baby Back Ribs <span>$80</span></div>
+        <div>Chicken (5 quarters) <span>$70</span></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <footer class="contact">
+      <p class="contact-name">Contact Jesse</p>
+      <p class="phone">831-737-9681</p>
+      <p>DM on Instagram <span>@jroqs_bbq</span></p>
+      
+      <div class="deadline-banner">
+        <p class="deadline-text">
+          Pre-orders until Friday Feb 6th • Pick-up Sunday Feb 8th
+        </p>
+      </div>
+      
+      <p class="delivery-note">We will also be testing out a delivery system</p>
+    </footer>
+
+  </main>
+
+</body>
 </html>

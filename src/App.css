@@ -26,7 +26,7 @@
 .section h2 { font-size: 1.4rem; margin-bottom: 24px; }
 
 /* Projects */
-.project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.project-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
 .card {
   border: 1px solid #262a33; border-radius: 12px; padding: 22px;
   background: #161a21; transition: border-color 0.15s, transform 0.15s;
@@ -52,3 +52,5 @@
   .hero h1 { font-size: 2.2rem; }
   .project-grid { grid-template-columns: 1fr; }
 }
+.learning { font-size: 0.95rem; color: #7c8598; margin: 24px 0 12px; font-weight: 500; }
+.card a { color: #6ea8fe; font-size: 0.9rem; }

@@ -8,11 +8,11 @@ function App() {
       <header className="hero">
         <p className="eyebrow">Vancouver, BC</p>
         <h1>Petar Lazic</h1>
-        <p className="tagline">Junior Full-Stack Developer</p>
+        <p className="tagline">Computer Systems Technology Student, BCIT</p>
         <p className="intro">
-          I build software across the stack — from multiplayer game systems
-          in C# to web apps with JavaScript, TypeScript, and Node.js.
-          Currently completing the Computer Systems Technology diploma at BCIT.
+          BCIT Computer Systems Technology student with 5+ years in
+          high-volume restaurants. I build practical tools with AI-assisted
+          development and can explain how they work.
         </p>
         <div className="links">
           <a href="https://github.com/Shokisnipes" target="_blank" rel="noreferrer">GitHub</a>
@@ -25,21 +25,20 @@ function App() {
         <h2>Projects</h2>
         <div className="project-grid">
           <article className="card">
-            <h3>BenchBall</h3>
-            <p className="stack">S&box · C#</p>
+            <h3>Tip-Out Tracker</h3>
+            <p className="stack">Web app · PWA</p>
             <p>
-              A multiplayer dodgeball/basketball hybrid with full-team
-              elimination and a live in-match revival system. Built on a
-              rigidbody physics player controller for Gang Beasts–style movement.
+              A phone-first web app for restaurant shift cashouts. Scan the
+              system cashout print, pick a role (server, shift leader or
+              bartender), and it applies the venue's tip-out rates and checks
+              expected tips against what you receive, with checks on the money
+              math. I specified and directed the build with AI-assisted
+              development.
             </p>
-          </article>
-
-          <article className="card">
-            <h3>Co-op Survival Horror</h3>
-            <p className="stack">S&box · C#</p>
             <p>
-              A stealth-based co-op prototype where players stay hidden while
-              a monster stalks a shared city environment.
+              <a href="https://extraordinary-frangollo-69fba7.netlify.app" target="_blank" rel="noreferrer">
+                Open the app
+              </a>
             </p>
           </article>
         </div>
@@ -49,16 +48,11 @@ function App() {
       <section className="section">
         <h2>Skills</h2>
         <ul className="skills">
-          <li>JavaScript</li>
-          <li>TypeScript</li>
-          <li>React</li>
-          <li>Node.js</li>
-          <li>C#</li>
-          <li>Java</li>
-          <li>Python</li>
-          <li>C</li>
-          <li>SQL</li>
-          <li>Git</li>
+          {['Java','Python','C','C#','JavaScript','SQL','Git & GitHub'].map(x => <li key={x}>{x}</li>)}
+        </ul>
+        <h3 className="learning">Currently learning</h3>
+        <ul className="skills">
+          {['TypeScript','React','Vite','Node.js'].map(x => <li key={x}>{x}</li>)}
         </ul>
       </section>
 
